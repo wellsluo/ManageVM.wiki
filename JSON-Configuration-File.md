@@ -1,4 +1,4 @@
-```JSON
+```
 {
     "VM_TYPE":                      1,                               /* 0: VM as host (nested virtualization) | 1: VM */
     "VM_TYPE_HOST_PATH":            "V:\\hostVM",                    // the full path if VM as host
